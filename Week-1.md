@@ -4,6 +4,8 @@ In the first week I created a prototype within Adobe XD with the loading state a
 
 <img width="448" alt="image" src="https://user-images.githubusercontent.com/74224093/222174275-13d52411-17cb-490f-93c3-f1fb890bdcbd.png">
 
+Prototype link: https://xd.adobe.com/view/730d2f8f-3bda-4c29-8d04-72d1b511a30d-265e/
+
 
 
 
